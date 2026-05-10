@@ -37,8 +37,13 @@ export default function Hero({ onNav }) {
           <div className="hero-typing">
             {typed}<span className="cursor-blink">|</span>
           </div>
+          <div className="hero-label">// About me</div>
           <p className="hero-desc">
-            Passionné par la création d'applications web.
+            Étudiant développeur en 1ère année à Epitech, je suis passionné par la création
+d'applications web, aussi bien côté frontend que backend. Rigoureux et curieux,
+j'aime apprendre de nouveaux outils et relever des défis techniques.
+Actuellement à la recherche d'un stage pour acquérir une première expérience
+professionnelle et contribuer à des projets concrets.
           </p>
           <div className="hero-cta">
             <a className="btn btn-primary" onClick={() => onNav("projects")}>Voir mes projets</a>

@@ -146,6 +146,15 @@ body {
   margin-bottom: 1.4rem; min-height: 1.4rem;
   animation: fadeUp 0.7s 0.2s ease both;
 }
+
+.hero-label {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--text);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
 .cursor-blink {
   color: var(--accent);
   animation: blink 1s step-end infinite;
